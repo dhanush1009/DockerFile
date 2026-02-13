@@ -25,7 +25,7 @@ const main = async () => {
   try {
     // Connect to MongoDB
     log('Step 1', 'Connecting to MongoDB...', '\x1b[35m');
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/allcollegeevents', {
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://192.168.85.129:27017/allcollegeevents', {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });

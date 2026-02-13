@@ -14,7 +14,7 @@ import { Badge } from "@/components/ui/badge";
 import { toast } from "@/hooks/use-toast";
 import { ArrowLeft, Plus, Loader, X, Upload, Image as ImageIcon } from "lucide-react";
 
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "http://192.168.85.129:5000/api";
 
 const EVENT_TYPES = [
   "Workshop", "Hackathon", "Conference", "Webinar", "Networking",

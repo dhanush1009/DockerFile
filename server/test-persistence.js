@@ -6,7 +6,7 @@
 
 import fetch from 'node-fetch';
 
-const API_BASE = 'http://localhost:5000/api/freelancer';
+const API_BASE = 'http://192.168.85.129:5000/api/freelancer';
 const userId = 'test-user-' + Date.now();
 
 const colors = {

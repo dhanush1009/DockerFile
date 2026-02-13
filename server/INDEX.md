@@ -360,7 +360,7 @@ See **SETUP_AND_DEPLOYMENT.md** for more troubleshooting.
 
 ### Curl Example
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",

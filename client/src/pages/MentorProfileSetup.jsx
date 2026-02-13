@@ -59,7 +59,7 @@ const MentorProfileSetup = () => {
     const fetchMentorProfile = async () => {
       try {
         const token = localStorage.getItem('authToken');
-        const response = await fetch('http://localhost:5000/api/mentors/profile/me', {
+        const response = await fetch('http://192.168.85.129:5000/api/mentors/profile/me', {
           method: 'GET',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -211,7 +211,7 @@ const MentorProfileSetup = () => {
       setLoading(true);
       const token = localStorage.getItem('authToken');
 
-      const response = await fetch('http://localhost:5000/api/mentors/profile', {
+      const response = await fetch('http://192.168.85.129:5000/api/mentors/profile', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

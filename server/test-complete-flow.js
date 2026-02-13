@@ -9,7 +9,7 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'http://192.168.85.129:5000/api';
 
 let authToken = null;
 let studentUserId = null;

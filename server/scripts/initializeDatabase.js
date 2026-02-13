@@ -13,7 +13,7 @@ dotenv.config();
 async function initializeDatabase() {
   try {
     // Connect to MongoDB
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/allcollegeevents', {
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://192.168.85.129:27017/allcollegeevents', {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });

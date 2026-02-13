@@ -253,7 +253,7 @@ node test-ai-job-finder.js
 
 ### 3. Use Endpoints
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",

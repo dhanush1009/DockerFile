@@ -6,7 +6,7 @@
  * backend code execution endpoints
  */
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://192.168.85.129:5000';
 const API_TIMEOUT = 30000;
 
 class CodeExecutionAPI {

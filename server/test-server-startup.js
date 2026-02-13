@@ -31,7 +31,7 @@ setTimeout(async () => {
   console.log('\n✅ Waiting for server to start...');
   
   try {
-    const response = await axios.get('http://localhost:5000/health', { timeout: 5000 });
+    const response = await axios.get('http://192.168.85.129:5000/health', { timeout: 5000 });
     console.log('✅ Health check passed!');
     console.log(`Response: ${JSON.stringify(response.data)}`);
   } catch (error) {

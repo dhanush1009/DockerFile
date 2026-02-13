@@ -27,7 +27,7 @@ npm run dev
 ### Step 4: Test Endpoints ✅
 ```bash
 # Test comprehensive recommendations
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",
@@ -210,7 +210,7 @@ export default function App() {
 
 ### Test 1: Comprehensive Search
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",
@@ -243,7 +243,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive 
 
 ### Test 2: By City
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/by-city \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/by-city \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Mumbai",
@@ -253,7 +253,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/by-city \
 
 ### Test 3: By Role
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/by-role \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/by-role \
   -H "Content-Type: application/json" \
   -d '{
     "role": "Frontend Developer",
@@ -263,7 +263,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/by-role \
 
 ### Test 4: With Query Params
 ```bash
-curl -X GET "http://localhost:5000/api/freelancer/ai-job-finder?city=Bangalore&role=DevOps%20Engineer&experience=5"
+curl -X GET "http://192.168.85.129:5000/api/freelancer/ai-job-finder?city=Bangalore&role=DevOps%20Engineer&experience=5"
 ```
 
 ---
@@ -451,10 +451,10 @@ After setup, verify:
 
 ```bash
 # 1. Server is running
-curl http://localhost:5000/health
+curl http://192.168.85.129:5000/health
 
 # 2. Groq API is configured
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{"city": "Bangalore", "role": "Developer"}'
 

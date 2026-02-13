@@ -6,7 +6,7 @@ import Faculty from './models/Faculty.js';
 
 async function test() {
   try {
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/allcollegeeventsprod');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://192.168.85.129:27017/allcollegeeventsprod');
     console.log('Connected to MongoDB');
 
     // Create a test Faculty

@@ -23,7 +23,7 @@ npm run dev
 
 ### Example 1: Basic Job Search (City + Role)
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/by-city \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/by-city \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",
@@ -33,7 +33,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/by-city \
 
 ### Example 2: Comprehensive Search (Best Accuracy)
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",
@@ -46,7 +46,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive 
 
 ### Example 3: Role-Based Search
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/by-role \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/by-role \
   -H "Content-Type: application/json" \
   -d '{
     "role": "Frontend Developer",

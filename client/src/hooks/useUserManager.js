@@ -4,7 +4,7 @@ import { useState, useCallback } from 'react';
  * Custom hook for managing user data including wishlists, reminders, and created events
  */
 export const useUserManager = () => {
-  const API_BASE_URL = 'http://localhost:5000/api';
+  const API_BASE_URL = 'http://192.168.85.129:5000/api';
   
   // Get the current user ID (from localStorage or any other source)
   const getCurrentUserId = useCallback(() => {

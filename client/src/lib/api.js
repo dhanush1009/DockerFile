@@ -3,7 +3,7 @@
  * Handles all HTTP requests to backend with authentication
  */
 
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "http://192.168.85.129:5000/api";
 
 /**
  * Get auth token from localStorage

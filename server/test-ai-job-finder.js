@@ -3,7 +3,7 @@
  * Tests all new job recommendation endpoints
  */
 
-const BASE_URL = 'http://localhost:5000/api/freelancer';
+const BASE_URL = 'http://192.168.85.129:5000/api/freelancer';
 
 // Test data
 const testUserId = 'demo-user-job-finder';

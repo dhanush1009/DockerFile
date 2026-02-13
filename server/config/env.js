@@ -59,10 +59,10 @@ const envSchema = {
 
   // Frontend Configuration
   FRONTEND_URL: {
-    value: process.env.FRONTEND_URL || 'http://localhost:8080',
+    value: process.env.FRONTEND_URL || 'http://192.168.85.129:8080',
   },
   CORS_ORIGIN: {
-    value: process.env.CORS_ORIGIN || 'http://localhost:8080',
+    value: process.env.CORS_ORIGIN || 'http://192.168.85.129:8080',
   },
 
   // Security Configuration

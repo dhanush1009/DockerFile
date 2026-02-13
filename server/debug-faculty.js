@@ -15,7 +15,7 @@ dotenv.config();
 const debugFaculty = async () => {
   try {
     // Connect to database
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/allcollegeevents');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://192.168.85.129:27017/allcollegeevents');
     console.log('✅ Connected to MongoDB');
 
     // Get all faculty

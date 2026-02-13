@@ -335,7 +335,7 @@ GROQ_FALLBACK_MODEL=llama-3.3-70b-versatile
 
 ### Example 1: Complete Job Search
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/comprehensive \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Bangalore",
@@ -348,7 +348,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/comprehensive 
 
 ### Example 2: Quick City Search
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/by-city \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/by-city \
   -H "Content-Type: application/json" \
   -d '{
     "city": "Mumbai",
@@ -358,7 +358,7 @@ curl -X POST http://localhost:5000/api/freelancer/recommendations/by-city \
 
 ### Example 3: Role-Focused Search
 ```bash
-curl -X POST http://localhost:5000/api/freelancer/recommendations/by-role \
+curl -X POST http://192.168.85.129:5000/api/freelancer/recommendations/by-role \
   -H "Content-Type: application/json" \
   -d '{
     "role": "Frontend Developer",

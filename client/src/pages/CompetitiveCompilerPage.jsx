@@ -584,7 +584,7 @@ int main() {
       // Execute code
       const startTime = performance.now();
 
-      const response = await fetch('http://localhost:5000/api/compiler/execute', {
+      const response = await fetch('http://192.168.85.129:5000/api/compiler/execute', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

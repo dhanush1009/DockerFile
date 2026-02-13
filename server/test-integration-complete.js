@@ -8,7 +8,7 @@
 
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:5000/api';
+const BASE_URL = 'http://192.168.85.129:5000/api';
 const colors = {
   reset: '\x1b[0m',
   bright: '\x1b[1m',

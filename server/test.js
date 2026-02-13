@@ -3,7 +3,7 @@
  * Run with: node test.js
  */
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'http://192.168.85.129:5000/api';
 
 // Test data
 const testUser = {

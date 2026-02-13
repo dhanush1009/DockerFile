@@ -60,7 +60,7 @@ const EventDetailNew = () => {
   const [rating, setRating] = useState(5);
   const [submittingReview, setSubmittingReview] = useState(false);
 
-  const API_BASE_URL = 'http://localhost:5000/api';
+  const API_BASE_URL = 'http://192.168.85.129:5000/api';
 
   useEffect(() => {
     fetchEventDetails();

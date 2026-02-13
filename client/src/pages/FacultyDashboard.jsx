@@ -123,7 +123,7 @@ const FacultyDashboard = () => {
         }
 
         // Fetch profile
-        const profileRes = await fetch('http://localhost:5000/api/faculty/profile', {
+        const profileRes = await fetch('http://192.168.85.129:5000/api/faculty/profile', {
           method: 'GET',
           headers: { 
             'Authorization': `Bearer ${token}`,
@@ -137,7 +137,7 @@ const FacultyDashboard = () => {
         }
 
         // Fetch statistics
-        const statsRes = await fetch('http://localhost:5000/api/faculty/statistics', {
+        const statsRes = await fetch('http://192.168.85.129:5000/api/faculty/statistics', {
           method: 'GET',
           headers: { 
             'Authorization': `Bearer ${token}`,
@@ -151,7 +151,7 @@ const FacultyDashboard = () => {
         }
 
         // Fetch my events
-        const eventsRes = await fetch('http://localhost:5000/api/faculty/my-events', {
+        const eventsRes = await fetch('http://192.168.85.129:5000/api/faculty/my-events', {
           method: 'GET',
           headers: { 
             'Authorization': `Bearer ${token}`,
@@ -166,7 +166,7 @@ const FacultyDashboard = () => {
 
         // Fetch mentor profile
         try {
-          const mentorRes = await fetch('http://localhost:5000/api/mentors/profile/me', {
+          const mentorRes = await fetch('http://192.168.85.129:5000/api/mentors/profile/me', {
             method: 'GET',
             headers: { 
               'Authorization': `Bearer ${token}`,
@@ -185,7 +185,7 @@ const FacultyDashboard = () => {
 
         // Calculate mentor stats from requests
         try {
-          const requestsRes = await fetch('http://localhost:5000/api/mentors/faculty-requests', {
+          const requestsRes = await fetch('http://192.168.85.129:5000/api/mentors/faculty-requests', {
             method: 'GET',
             headers: { 
               'Authorization': `Bearer ${token}`,
@@ -242,7 +242,7 @@ const FacultyDashboard = () => {
         throw new Error('No authentication token found. Please log in again.');
       }
       
-      const res = await fetch(`http://localhost:5000/api/faculty/events/${eventId}/registrations`, {
+      const res = await fetch(`http://192.168.85.129:5000/api/faculty/events/${eventId}/registrations`, {
         method: 'GET',
         headers: { 
           'Authorization': `Bearer ${token}`,
@@ -267,7 +267,7 @@ const FacultyDashboard = () => {
   // Search Events
   const handleSearchEvents = async () => {
     try {
-      let url = `http://localhost:5000/api/faculty/search-events?`;
+      let url = `http://192.168.85.129:5000/api/faculty/search-events?`;
       if (searchQuery) url += `query=${searchQuery}&`;
       if (searchCategory) url += `category=${searchCategory}&`;
 
@@ -295,7 +295,7 @@ const FacultyDashboard = () => {
   useEffect(() => {
     const fetchFeatured = async () => {
       try {
-        const res = await fetch('http://localhost:5000/api/faculty/featured');
+        const res = await fetch('http://192.168.85.129:5000/api/faculty/featured');
         const data = await res.json();
         if (data.success) {
           setFeaturedFaculty(data.data);
@@ -329,7 +329,7 @@ const FacultyDashboard = () => {
         throw new Error('No authentication token found. Please log in again.');
       }
       
-      const res = await fetch('http://localhost:5000/api/faculty/events', {
+      const res = await fetch('http://192.168.85.129:5000/api/faculty/events', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -399,7 +399,7 @@ const FacultyDashboard = () => {
           deliverables: [],
         });
         // Refresh events
-        const eventsRes = await fetch('http://localhost:5000/api/faculty/my-events', {
+        const eventsRes = await fetch('http://192.168.85.129:5000/api/faculty/my-events', {
           method: 'GET',
           headers: { 
             'Authorization': `Bearer ${token}`,
@@ -481,7 +481,7 @@ const FacultyDashboard = () => {
         throw new Error('No authentication token found. Please log in again.');
       }
       
-      const res = await fetch(`http://localhost:5000/api/faculty/events/${eventId}`, {
+      const res = await fetch(`http://192.168.85.129:5000/api/faculty/events/${eventId}`, {
         method: 'DELETE',
         headers: { 
           'Authorization': `Bearer ${token}`,
@@ -519,7 +519,7 @@ const FacultyDashboard = () => {
       
       const newStatus = status === 'Attended' ? 'Registered' : 'Attended';
       
-      const res = await fetch(`http://localhost:5000/api/faculty/events/${eventId}/attendance`, {
+      const res = await fetch(`http://192.168.85.129:5000/api/faculty/events/${eventId}/attendance`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -553,7 +553,7 @@ const FacultyDashboard = () => {
       const token = localStorage.getItem('authToken');
       if (!token) throw new Error('No auth token');
 
-      const res = await fetch(`http://localhost:5000/api/mentors/faculty-request/${requestId}/accept`, {
+      const res = await fetch(`http://192.168.85.129:5000/api/mentors/faculty-request/${requestId}/accept`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -591,7 +591,7 @@ const FacultyDashboard = () => {
       const token = localStorage.getItem('authToken');
       if (!token) throw new Error('No auth token');
 
-      const res = await fetch(`http://localhost:5000/api/mentors/faculty-request/${requestId}/reject`, {
+      const res = await fetch(`http://192.168.85.129:5000/api/mentors/faculty-request/${requestId}/reject`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

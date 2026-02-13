@@ -31,10 +31,10 @@ const PORT = process.env.PORT || 5000;
 const corsOptions = {
   origin: (origin, callback) => {
     const allowedOrigins = [
-      'http://localhost:8080',
-      'http://localhost:8081', 
-      'http://localhost:5173',
-      'http://localhost:3000',
+      'http://192.168.85.129:8080',
+      'http://192.168.85.129:8081', 
+      'http://192.168.85.129:5173',
+      'http://192.168.85.129:3000',
       'http://127.0.0.1:8080',
       'http://127.0.0.1:8081',
     ];
@@ -172,7 +172,7 @@ const server = app.listen(PORT, () => {
 ╚════════════════════════════════════════╝
   `);
   console.log('✅ Server is now listening for incoming requests...');
-  console.log(`🔗 Test endpoint: http://localhost:${PORT}/health`);
+  console.log(`🔗 Test endpoint: http://192.168.85.129:${PORT}/health`);
 });
 
 server.on('error', (err) => {

@@ -19,7 +19,7 @@ import {
 import EventCard from "@/components/EventCard";
 import "./IndustryDashboard.css";
 
-const API_BASE = "http://localhost:5000/api/industry";
+const API_BASE = "http://192.168.85.129:5000/api/industry";
 
 // Modal Component
 const Modal = ({ isOpen, title, children, onClose }) => {

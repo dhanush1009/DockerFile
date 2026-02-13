@@ -19,8 +19,8 @@ import {
 import EventCard from "@/components/EventCard";
 import "./IndustryDashboard.css";
 
-const API_BASE = "http://localhost:5000/api/industry";
-const SERVER_API = "http://localhost:5000/api"; // general server API for jobs/applications
+const API_BASE = "http://192.168.85.129:5000/api/industry";
+const SERVER_API = "http://192.168.85.129:5000/api"; // general server API for jobs/applications
 
 // Get authentication token from localStorage or create test token for development
 const getAuthToken = async () => {
@@ -39,7 +39,7 @@ const getAuthToken = async () => {
     console.warn("⚠️ No token found. Creating test user for development...");
     try {
       // Register/login test user
-      const response = await fetch("http://localhost:5000/api/auth/signup", {
+      const response = await fetch("http://192.168.85.129:5000/api/auth/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

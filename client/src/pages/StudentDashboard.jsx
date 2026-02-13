@@ -127,7 +127,7 @@ const StudentDashboard = () => {
           const token = localStorage.getItem('authToken') || localStorage.getItem('token');
           if (!token) return;
 
-          const response = await fetch('http://localhost:5000/api/mentors/my-requests', {
+          const response = await fetch('http://192.168.85.129:5000/api/mentors/my-requests', {
             headers: {
               'Authorization': `Bearer ${token}`,
             },
@@ -214,7 +214,7 @@ const StudentDashboard = () => {
         setMentorsLoading(true);
         
         // Fetch faculty with mentor profiles enriched (new optimized endpoint)
-        const response = await fetch('http://localhost:5000/api/faculty/mentors/complete', {
+        const response = await fetch('http://192.168.85.129:5000/api/faculty/mentors/complete', {
           method: 'GET',
           headers: {
             'Content-Type': 'application/json',
@@ -265,7 +265,7 @@ const StudentDashboard = () => {
           const token = localStorage.getItem('authToken') || localStorage.getItem('token');
           if (!token) return;
 
-          const requestsRes = await fetch('http://localhost:5000/api/mentors/my-requests', {
+          const requestsRes = await fetch('http://192.168.85.129:5000/api/mentors/my-requests', {
             headers: {
               'Authorization': `Bearer ${token}`,
             },
@@ -395,7 +395,7 @@ const StudentDashboard = () => {
       }
 
       // Send mentor request to backend - using new faculty-based endpoint
-      const response = await fetch('http://localhost:5000/api/mentors/faculty-request', {
+      const response = await fetch('http://192.168.85.129:5000/api/mentors/faculty-request', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

@@ -7,7 +7,7 @@
 
 import fetch from 'node-fetch';
 
-const BASE_URL = 'http://localhost:5000/api';
+const BASE_URL = 'http://192.168.85.129:5000/api';
 let authToken = '';
 let studentId = '';
 let industryId = '';

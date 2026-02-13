@@ -145,7 +145,7 @@ const FreelancerPage = () => {
   const [selectedCity, setSelectedCity] = useState('Bangalore');
 
   // API Helper
-  const API_BASE = 'http://localhost:5000/api/freelancer';
+  const API_BASE = 'http://192.168.85.129:5000/api/freelancer';
 
   const getAuthToken = () => {
     return localStorage.getItem('authToken') || localStorage.getItem('token');

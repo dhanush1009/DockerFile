@@ -3,7 +3,7 @@
  * Tests complete end-to-end mentor request system
  */
 
-const API = 'http://localhost:5000/api';
+const API = 'http://192.168.85.129:5000/api';
 
 // MongoDB connection for direct queries
 import mongoose from 'mongoose';
@@ -16,7 +16,7 @@ async function test() {
 
   try {
     // Connect to MongoDB
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/allcollegeevents');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://192.168.85.129:27017/allcollegeevents');
     console.log('Connected to MongoDB');
 
     // ============================================

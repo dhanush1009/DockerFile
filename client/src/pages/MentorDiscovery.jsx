@@ -98,7 +98,7 @@ const MentorDiscovery = () => {
     try {
       setLoading(true);
       const token = localStorage.getItem('authToken');
-      const response = await fetch('http://localhost:5000/api/mentors/list?limit=100', {
+      const response = await fetch('http://192.168.85.129:5000/api/mentors/list?limit=100', {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -137,7 +137,7 @@ const MentorDiscovery = () => {
       }
 
       const token = localStorage.getItem('authToken');
-      const response = await fetch('http://localhost:5000/api/mentors/request/send', {
+      const response = await fetch('http://192.168.85.129:5000/api/mentors/request/send', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

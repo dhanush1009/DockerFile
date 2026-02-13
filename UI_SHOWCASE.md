@@ -309,7 +309,7 @@ Full: 50%
 
 ### To Start Using
 1. ✅ Application is already running
-2. ✅ Navigate to http://localhost:8080/
+2. ✅ Navigate to http://192.168.85.129:8080/
 3. ✅ Explore the new landing page
 4. ✅ Try hovering over cards and buttons
 5. ✅ Test on different screen sizes

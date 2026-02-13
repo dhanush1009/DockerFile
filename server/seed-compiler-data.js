@@ -205,7 +205,7 @@ const sampleTestCases = [
 async function seedDatabase() {
   try {
     // Connect to MongoDB
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/allcollegeevents');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://192.168.85.129:27017/allcollegeevents');
     console.log('✅ Connected to MongoDB');
 
     // Clear existing data

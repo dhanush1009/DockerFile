@@ -12,7 +12,7 @@ import { Alert, AlertDescription } from '@/components/ui/alert';
 import { toast } from '@/hooks/use-toast';
 import { X, Plus, Loader, AlertCircle, CheckCircle, Image as ImageIcon } from 'lucide-react';
 
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'http://192.168.85.129:5000/api';
 
 // Constants
 const EVENT_TYPES = [

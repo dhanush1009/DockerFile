@@ -2,7 +2,7 @@
  * Comprehensive API Test
  */
 
-const API = 'http://localhost:5000/api';
+const API = 'http://192.168.85.129:5000/api';
 const tomorrow = new Date();
 tomorrow.setDate(tomorrow.getDate() + 1);
 const startDate = tomorrow.toISOString().split('T')[0];
